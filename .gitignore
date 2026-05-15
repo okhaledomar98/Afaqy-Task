@@ -1,0 +1,7 @@
+target/
+logs/
+screenshots/
+*.class
+.idea/
+*.iml
+allure-results/
